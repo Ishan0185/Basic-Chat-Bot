@@ -21,8 +21,4 @@ public class ChatController {
         return new ChatResponse(reply);
     }
 
-    @GetMapping("/health")
-    public String health() {
-        return "ok";
-    }
 }
